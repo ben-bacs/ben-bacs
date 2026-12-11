@@ -4,4 +4,6 @@ BSIT student at West Visayas State University focused on backend development and
 
 i do commissions and projects
 
+anything will sufice
+
 [Email](mailto:benedictneilbacud@gmail.com)
