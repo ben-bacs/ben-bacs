@@ -28,19 +28,19 @@
 
 ---
 
-## 👋 About Me
+## About Me
 
 > *"Anything is possible if you're curious enough."*
 
 I'm **Benedict Neil D. Bacud**, a BSIT student at **West Visayas State University** (Iloilo City, Philippines) focused on **backend development**, **application security**, and **systems-minded engineering**. I enjoy working close to the metal with **Rust**, **Go**, and **PostgreSQL**, while also crafting fast, local-first desktop and web tools.
 
-- 🛠️ **Core Focus:** Backend APIs, resilient persistence, and application security
-- 🖥️ **Currently Building:** Native desktop utilities ([Tauri](https://v2.tauri.app/) + Rust) & privacy-first web apps
-- 📬 **Reach Me:** [benedictneilbacud@gmail.com](mailto:benedictneilbacud@gmail.com) · [Portfolio](https://ben-bacs.github.io/Portfolio/)
+- **Core Focus:** Backend APIs, resilient persistence, and application security
+- **Currently Building:** Native desktop utilities ([Tauri](https://v2.tauri.app/) + Rust) & privacy-first web apps
+- **Reach Me:** [benedictneilbacud@gmail.com](mailto:benedictneilbacud@gmail.com) · [Portfolio](https://ben-bacs.github.io/Portfolio/)
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | What It Does | Stack |
 | :--- | :--- | :--- |
@@ -49,7 +49,7 @@ I'm **Benedict Neil D. Bacud**, a BSIT student at **West Visayas State Universit
 | [**Portfolio**](https://ben-bacs.github.io/Portfolio/) ([Repo](https://github.com/ben-bacs/Portfolio)) | Personal developer portfolio showcasing projects, stack, and contact links | `TypeScript` `GitHub Pages` |
 
 <details>
-<summary>🔍 <b>Click to peek under the hood of my projects</b></summary>
+<summary><b>Click to peek under the hood of my projects</b></summary>
 
 - **RESONA (`Rust` + `Tauri v2` + `WebGL2`)**
   - Direct Windows **WASAPI loopback** capture via the `windows` crate — zero microphone permissions needed.
@@ -63,7 +63,7 @@ I'm **Benedict Neil D. Bacud**, a BSIT student at **West Visayas State Universit
 
 ---
 
-## 🧰 Tech Stack & Toolbox
+## Tech Stack & Toolbox
 
 **Core Backend & Systems**
 
@@ -90,17 +90,17 @@ I'm **Benedict Neil D. Bacud**, a BSIT student at **West Visayas State Universit
 
 ---
 
-## 💼 Commissions & Custom Projects
+## Commissions & Custom Projects
 
 <details open>
 <summary><b>Need something built? Click to expand what I take on (Anything goes!)</b></summary>
 
 I take on **commissions and custom projects** — from backend infrastructure to quick utilities and academic builds. Anything goes, let's build it!
 
-- ⚙️ **Backend APIs & Databases** — REST/RPC services, authentication flows, and PostgreSQL schema design in **Rust** or **Go**
-- 🖥️ **Desktop & Web Applications** — Lightweight native **Tauri** apps, **React / TypeScript** frontends, and offline-first PWAs
-- 🛡️ **Security & Tooling** — Input validation hardening, secure persistence, CLI utilities, and workflow automation
-- 🧪 **Custom & Student Projects** — Prototypes, capstone builds, debugging, and clean documentation
+- **Backend APIs & Databases** — REST/RPC services, authentication flows, and PostgreSQL schema design in **Rust** or **Go**
+- **Desktop & Web Applications** — Lightweight native **Tauri** apps, **React / TypeScript** frontends, and offline-first PWAs
+- **Security & Tooling** — Input validation hardening, secure persistence, CLI utilities, and workflow automation
+- **Custom & Student Projects** — Prototypes, capstone builds, debugging, and clean documentation
 
 <p align="left">
   <a href="mailto:benedictneilbacud@gmail.com?subject=Project%20Commission%20Inquiry">
@@ -112,7 +112,7 @@ I take on **commissions and custom projects** — from backend infrastructure to
 
 ---
 
-## 📈 Live GitHub Activity
+## Live GitHub Activity
 
 <!-- Animated Contribution Snake (auto-adapts to GitHub light/dark theme) -->
 <div align="center">
@@ -126,7 +126,7 @@ I take on **commissions and custom projects** — from backend infrastructure to
 <br />
 
 <details open>
-<summary>📊 <b>Live GitHub Stats & Streak</b></summary>
+<summary><b>Live GitHub Stats & Streak</b></summary>
 
 <div align="center">
   <a href="https://github.com/ben-bacs?tab=repositories">
