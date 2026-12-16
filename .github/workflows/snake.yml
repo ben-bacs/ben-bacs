@@ -1,4 +1,4 @@
-name: Generate Contribution Snake
+name: Generate Contribution Snake & Terminal Card
 
 on:
   schedule:
@@ -17,6 +17,9 @@ jobs:
     timeout-minutes: 10
 
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Generate GitHub Contributions Graph as a Snake
         uses: Platane/snk/svg-only@v3
         with:
@@ -25,8 +28,13 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Push Snake SVGs to output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+      - name: Generate Terminal Profile Cards
+        run: python3 .github/scripts/generate_terminal_card.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Push Generated SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v5.1.0
         if: success()
         with:
           target_branch: output

@@ -15,14 +15,26 @@
   <a href="https://ben-bacs.github.io/Portfolio/">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-1f6feb?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="mailto:benedictneilbacud@gmail.com">
-    <img src="https://img.shields.io/badge/Email-benedictneilbacud%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="https://ben-bacs.github.io/Portfolio/Benedict_Neil_Bacud_CV.pdf">
+    <img src="https://img.shields.io/badge/Resume-CV%20(PDF)-30363d?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Curriculum Vitae PDF" />
   </a>
-  <a href="mailto:benedictneilbacud@gmail.com?subject=Project%20Commission%20Inquiry">
-    <img src="https://img.shields.io/badge/Commissions-Open%20for%20Work-2ea043?style=for-the-badge&logo=rocket&logoColor=white" alt="Open for Commissions" />
+  <a href="https://github.com/ben-bacs/ben-bacs/issues/new?template=commission.yml">
+    <img src="https://img.shields.io/badge/Commissions-Request%20a%20Build-2ea043?style=for-the-badge&logo=rocket&logoColor=white" alt="Request a Commission" />
+  </a>
+  <a href="mailto:benedictneilbacud@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=ben-bacs&label=Profile+Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 </p>
+
+<br />
+
+<!-- Auto-Updating Terminal Profile Card (adapts to light/dark theme) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ben-bacs/ben-bacs/output/terminal-card-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ben-bacs/ben-bacs/output/terminal-card-light.svg" />
+  <img alt="ben-bacs Terminal Profile Card" src="https://raw.githubusercontent.com/ben-bacs/ben-bacs/output/terminal-card-dark.svg" width="100%" />
+</picture>
 
 </div>
 
@@ -32,11 +44,11 @@
 
 > *"Anything is possible if you're curious enough."*
 
-I'm **Benedict Neil D. Bacud**, a BSIT student at **West Visayas State University** (Iloilo City, Philippines) focused on **backend development**, **application security**, and **systems-minded engineering**. I enjoy working close to the metal with **Rust**, **Go**, and **PostgreSQL**, while also crafting fast, local-first desktop and web tools.
+I'm **Benedict Neil D. Bacud**, a BSIT (Network & Information Security) student at **West Visayas State University** (Iloilo City, Philippines) focused on **backend development**, **application security**, and **systems-minded engineering**. I enjoy working close to the metal with **Rust**, **Go**, and **PostgreSQL**, while also crafting fast, local-first desktop and web tools.
 
-- **Core Focus:** Backend APIs, resilient persistence, and application security
-- **Currently Building:** Native desktop utilities ([Tauri](https://v2.tauri.app/) + Rust) & privacy-first web apps
-- **Reach Me:** [benedictneilbacud@gmail.com](mailto:benedictneilbacud@gmail.com) · [Portfolio](https://ben-bacs.github.io/Portfolio/)
+- **Core Focus:** Backend APIs, resilient persistence, sandboxing, and application security
+- **Currently Building:** Browser Linux sandboxes ([SHELLGROUND](https://github.com/LINUX-PROJECTS-BENSOY/shellground)), native desktop utilities ([Tauri](https://v2.tauri.app/) + Rust), and privacy-first web apps
+- **Reach Me:** [benedictneilbacud@gmail.com](mailto:benedictneilbacud@gmail.com) · [Portfolio](https://ben-bacs.github.io/Portfolio/) · [1-Click Commission Form](https://github.com/ben-bacs/ben-bacs/issues/new?template=commission.yml)
 
 ---
 
@@ -44,13 +56,17 @@ I'm **Benedict Neil D. Bacud**, a BSIT student at **West Visayas State Universit
 
 | Project | What It Does | Stack |
 | :--- | :--- | :--- |
+| [**SHELLGROUND**](https://github.com/LINUX-PROJECTS-BENSOY/shellground) | Browser-based Linux command training platform with WASIX sandboxing | `TypeScript` `WASIX` `Linux` |
 | [**RESONA**](https://github.com/ben-bacs/RESONA) | Music-reactive ambient idle visualizer for Windows 11 using native WASAPI loopback audio capture and hardware-accelerated shaders | `Rust` `Tauri v2` `React` `TypeScript` `WebGL2` |
 | [**AutoRest**](https://github.com/ben-bacs/Sleep-Tracker) | 100% private, local-first sleep tracking & sleep debt analytics PWA with an OLED dashboard and synthesized soundscapes | `TypeScript` `Web Audio API` `SVG` `PWA` |
-| [**Portfolio**](https://ben-bacs.github.io/Portfolio/) ([Repo](https://github.com/ben-bacs/Portfolio)) | Personal developer portfolio showcasing projects, stack, and contact links | `TypeScript` `GitHub Pages` |
+| [**Portfolio**](https://ben-bacs.github.io/Portfolio/) ([Repo](https://github.com/ben-bacs/Portfolio)) | Personal engineering portfolio in a Technical Blueprint layout with live Manila telemetry and interactive contribution matrix | `TypeScript` `React` `Vite` `Canvas2D` |
+| [**BSIT 4B NIS/ST Hub**](https://ben-bacs.github.io/bsit4b-nis-st/) ([Repo](https://github.com/ben-bacs/bsit4b-nis-st)) | Interactive study reader and slide deck hub covering 479 slides across Cyberforensics (`CIT 245`) and IAS 2 (`CIT 220`) | `TypeScript` `React` `GitHub Pages` |
 
 <details>
 <summary><b>Click to peek under the hood of my projects</b></summary>
 
+- **SHELLGROUND (`TypeScript` + `WASIX` + `Linux`)**
+  - Trains Linux command fluency directly in the browser using isolated WASIX sandboxing — no VM setup or host OS management required.
 - **RESONA (`Rust` + `Tauri v2` + `WebGL2`)**
   - Direct Windows **WASAPI loopback** capture via the `windows` crate — zero microphone permissions needed.
   - Native Rust DSP pipeline featuring a **64-band logarithmic FFT filterbank**, Hann windowing, `-60/-66 dBFS` activity hysteresis, and adaptive transient onset detection.
@@ -60,6 +76,15 @@ I'm **Benedict Neil D. Bacud**, a BSIT student at **West Visayas State Universit
   - Procedural **Web Audio API** synthesizer generating Pink Noise, Brown Noise, Rain, and Ocean Waves offline with zero external audio files.
 
 </details>
+
+---
+
+## Open Source Contributions
+
+| Repository | Pull Request | Focus |
+| :--- | :--- | :--- |
+| **mealie-recipes/mealie** | [**#8984**](https://github.com/mealie-recipes/mealie/pull/8984) (`Merged`) | `fix: pass column aliases when filtering recipe suggestions` |
+| **calcom/cal.diy** | [**#30158**](https://github.com/calcom/cal.diy/pull/30158) (`Security`) | `fix(security): validate ICS and avatar fetch URLs` |
 
 ---
 
@@ -93,9 +118,9 @@ I'm **Benedict Neil D. Bacud**, a BSIT student at **West Visayas State Universit
 ## Commissions & Custom Projects
 
 <details open>
-<summary><b>Need something built? Click to expand what I take on (Anything goes!)</b></summary>
+<summary><b>Need something built? Click to expand what I take on (Anything goes)</b></summary>
 
-I take on **commissions and custom projects** — from backend infrastructure to quick utilities and academic builds. Anything goes, let's build it!
+I take on **commissions and custom projects** — from backend infrastructure to quick utilities and academic builds. Anything goes, let's build it.
 
 - **Backend APIs & Databases** — REST/RPC services, authentication flows, and PostgreSQL schema design in **Rust** or **Go**
 - **Desktop & Web Applications** — Lightweight native **Tauri** apps, **React / TypeScript** frontends, and offline-first PWAs
@@ -103,6 +128,9 @@ I take on **commissions and custom projects** — from backend infrastructure to
 - **Custom & Student Projects** — Prototypes, capstone builds, debugging, and clean documentation
 
 <p align="left">
+  <a href="https://github.com/ben-bacs/ben-bacs/issues/new?template=commission.yml">
+    <img src="https://img.shields.io/badge/Open%20Commission%20Form-1--Click%20Brief-2ea043?style=for-the-badge&logo=github&logoColor=white" alt="Open Commission Form" />
+  </a>
   <a href="mailto:benedictneilbacud@gmail.com?subject=Project%20Commission%20Inquiry">
     <img src="https://img.shields.io/badge/Start%20a%20Conversation-Email%20Me-1f6feb?style=for-the-badge&logo=gmail&logoColor=white" alt="Start a Conversation" />
   </a>
@@ -126,14 +154,20 @@ I take on **commissions and custom projects** — from backend infrastructure to
 <br />
 
 <details open>
-<summary><b>Live GitHub Stats & Streak</b></summary>
+<summary><b>Live GitHub Stats, Streak & Languages</b></summary>
 
 <div align="center">
   <a href="https://github.com/ben-bacs?tab=repositories">
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=ben-bacs&show_icons=true&theme=tokyonight&hide_border=true" alt="ben-bacs GitHub Stats" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=ben-bacs&show_icons=true&theme=tokyonight&hide_border=true" alt="ben-bacs GitHub Stats" />
   </a>
   <a href="https://github.com/ben-bacs">
-    <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=ben-bacs&theme=tokyonight&hide_border=true" alt="ben-bacs GitHub Streak" />
+    <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=ben-bacs&theme=tokyonight&hide_border=true" alt="ben-bacs GitHub Streak" />
+  </a>
+</div>
+
+<div align="center">
+  <a href="https://github.com/ben-bacs?tab=repositories">
+    <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ben-bacs&layout=compact&theme=tokyonight&hide_border=true" alt="ben-bacs Top Languages" />
   </a>
 </div>
 
