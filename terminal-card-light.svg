@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300" role="img" aria-label="ben-bacs terminal profile card">
+  <style>
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size: 13px;
+    }
+    .title {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size: 12px;
+    }
+    .meta {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size: 11px;
+    }
+  </style>
+
+  <!-- Window Frame -->
+  <rect x="1" y="1" width="858" height="298" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" />
+  <path d="M 1 11 A 10 10 0 0 1 11 1 L 849 1 A 10 10 0 0 1 859 11 L 859 36 L 1 36 Z" fill="#f6f8fa" />
+  <line x1="1" y1="36" x2="859" y2="36" stroke="#d0d7de" stroke-width="1" />
+
+  <!-- Window Controls & Title -->
+  <circle cx="22" cy="18.5" r="5.5" fill="#ff5f56" />
+  <circle cx="40" cy="18.5" r="5.5" fill="#ffbd2e" />
+  <circle cx="58" cy="18.5" r="5.5" fill="#27c93f" />
+  <text x="430" y="23" text-anchor="middle" fill="#57606a" class="title">ben-bacs@wvsu: ~</text>
+
+  <!-- Prompt -->
+  <text x="24" y="64" class="mono">
+    <tspan fill="#1a7f37" font-weight="700">ben-bacs@wvsu</tspan><tspan fill="#57606a">:</tspan><tspan fill="#0969da" font-weight="700">~</tspan><tspan fill="#57606a">$ </tspan><tspan fill="#24292f">neofetch --profile</tspan>
+  </text>
+
+  <!-- Left Monogram -->
+  <g class="mono">
+  <text x="24" y="100" fill="#0969da" xml:space="preserve">+--------------------+</text>
+  <text x="24" y="119" fill="#0969da" xml:space="preserve">|   BEN  //  BACS    |</text>
+  <text x="24" y="138" fill="#0969da" xml:space="preserve">|   ==============   |</text>
+  <text x="24" y="157" fill="#0969da" xml:space="preserve">|   WVSU  ·  CICT    |</text>
+  <text x="24" y="176" fill="#0969da" xml:space="preserve">|   BSIT  -  NIS     |</text>
+  <text x="24" y="195" fill="#0969da" xml:space="preserve">+--------------------+</text>
+  <text x="24" y="214" fill="#57606a" xml:space="preserve">  [ RUST | GO | PG ]  </text>
+  <text x="24" y="233" fill="#57606a" xml:space="preserve">  [  APPSEC · SYS  ]  </text>
+  </g>
+
+  <!-- Vertical Divider -->
+  <line x1="226" y1="84" x2="226" y2="270" stroke="#d0d7de" stroke-width="1" />
+
+  <!-- Right Telemetry -->
+  <g class="mono">
+  <text x="250" y="100" fill="#0969da" font-weight="700">User</text>
+  <text x="330" y="100" fill="#1f2328">Benedict Neil D. Bacud (ben-bacs)</text>
+  <text x="250" y="122" fill="#0969da" font-weight="700">Location</text>
+  <text x="330" y="122" fill="#1f2328">Iloilo City, Philippines</text>
+  <text x="250" y="144" fill="#0969da" font-weight="700">Focus</text>
+  <text x="330" y="144" fill="#1f2328">Backend Systems · Application Security</text>
+  <text x="250" y="166" fill="#0969da" font-weight="700">Stack</text>
+  <text x="330" y="166" fill="#1f2328">Rust · Go · PostgreSQL · TypeScript</text>
+  <text x="250" y="188" fill="#0969da" font-weight="700">OSS</text>
+  <text x="330" y="188" fill="#1f2328">Mealie PR #8984 (Merged) · Cal.com PR #30158</text>
+  <text x="250" y="210" fill="#0969da" font-weight="700">Status</text>
+  <text x="330" y="210" fill="#1f2328">Open for Commissions &amp; Custom Projects</text>
+  <text x="250" y="232" fill="#0969da" font-weight="700">Activity</text>
+  <text x="330" y="232" fill="#1f2328">8 Public Repos · 6 Stars · Latest: Portfolio (2026-11-25)</text>
+  </g>
+
+  <!-- ANSI Palette Swatches & Sync Date -->
+  <rect x="250" y="254" width="22" height="12" rx="2" fill="#24292f" />
+  <rect x="278" y="254" width="22" height="12" rx="2" fill="#cf222e" />
+  <rect x="306" y="254" width="22" height="12" rx="2" fill="#1a7f37" />
+  <rect x="334" y="254" width="22" height="12" rx="2" fill="#9a6700" />
+  <rect x="362" y="254" width="22" height="12" rx="2" fill="#0969da" />
+  <rect x="390" y="254" width="22" height="12" rx="2" fill="#8250df" />
+  <rect x="418" y="254" width="22" height="12" rx="2" fill="#1b7c83" />
+  <rect x="446" y="254" width="22" height="12" rx="2" fill="#eaeef2" />
+  <text x="836" y="264" text-anchor="end" fill="#57606a" class="meta">Updated 2026-12-18 UTC</text>
+</svg>
