@@ -153,6 +153,43 @@ I take on **commissions and custom projects** — from backend infrastructure to
 
 <br />
 
+<!-- Self-Hosted 90-Day Contribution Activity Graph (auto-adapts to light/dark theme) -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ben-bacs/ben-bacs/output/activity-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ben-bacs/ben-bacs/output/activity-graph-light.svg" />
+    <img alt="90-Day Contribution Activity Graph" src="https://raw.githubusercontent.com/ben-bacs/ben-bacs/output/activity-graph-dark.svg" width="100%" />
+  </picture>
+</div>
+
+<br />
+
+<details>
+<summary><b>3D Isometric Contribution Calendar</b></summary>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ben-bacs/ben-bacs/output/profile-night-green.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ben-bacs/ben-bacs/output/profile-green.svg" />
+    <img alt="3D Isometric Contribution Calendar" src="https://raw.githubusercontent.com/ben-bacs/ben-bacs/output/profile-night-green.svg" width="100%" />
+  </picture>
+</div>
+
+</details>
+
+<details>
+<summary><b>Recent Public Activity</b></summary>
+
+<!-- RECENT-ACTIVITY:START -->
+- `2026-11-27` — Starred [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
+- `2026-11-25` — Pushed commits to [ben-bacs/Portfolio](https://github.com/ben-bacs/Portfolio)
+- `2026-10-03` — Updated repository [ben-bacs/RESONA](https://github.com/ben-bacs/RESONA)
+- `2026-09-25` — Updated repository [ben-bacs/wellness-journal-presentation](https://github.com/ben-bacs/wellness-journal-presentation)
+- `2026-09-25` — Updated repository [ben-bacs/Sleep-Tracker](https://github.com/ben-bacs/Sleep-Tracker)
+<!-- RECENT-ACTIVITY:END -->
+
+</details>
+
 <details open>
 <summary><b>Live GitHub Stats, Streak & Languages</b></summary>
 
