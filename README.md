@@ -1,19 +1,21 @@
 # Benedict Neil D. Bacud
 
-**Backend Developer & Application Security** · BSIT (Network & Information Security), West Visayas State University  
-Iloilo City, Philippines (Open to Remote, Full-Time & Contract Roles)
+**Software Developer | Backend Engineering, Application Security & AI-Assisted Development** · BSIT (Network & Information Security), West Visayas State University  
+Iloilo City, Philippines · Open to remote and contract opportunities
 
 [Portfolio](https://ben-bacs.github.io/Portfolio/) · [Resume (PDF)](https://ben-bacs.github.io/Portfolio/Benedict_Neil_Bacud_CV.pdf) · [Email](mailto:benedictneildaculabacud@gmail.com)
 
 ---
 
-### Summary
+### About
 
-Fourth-year BS Information Technology student specializing in Network and Information Security with hands-on contract experience in backend authorization, typed API contracts, and PostgreSQL verification. Contributor to open-source Python and TypeScript repositories ([Mealie](https://github.com/mealie-recipes/mealie/pull/8984), [Cal.com](https://github.com/calcom/cal.diy/pull/30158)), and holder of TESDA Computer Systems Servicing NC II plus four Cisco Networking Academy credentials.
+Fourth-year BS Information Technology student specializing in Network and Information Security, with paid contract experience in backend authorization, typed API contracts, and PostgreSQL verification. I build developer tools, secure integrations, and reliable automated workflows. My interests include backend engineering, application security, CI/CD, and applying AI-assisted development and workflow automation to practical business problems.
+
+**Explore my work:** [HookAnvil](https://github.com/ben-bacs/hookanvil) · [Matrix Delta CI](https://github.com/ben-bacs/matrix-delta) · [Portfolio](https://ben-bacs.github.io/Portfolio/)
 
 ### Experience & Open Source
 
-- **Backend Assistant (Contract)** — *A.L.E.X. Car Dealership* (`Sep 2026 – Present`, Remote)  
+- **Backend Assistant (Paid Contract)** — *A.L.E.X. Car Dealership* (`Sep 2026 – Present`, Remote)  
   Implemented role-scoped authorization guards, strict API request/response validation, PostgreSQL schema/query verification checks, and automated browser regression tests gated in Git PRs.
 - **Open-Source Contributor** — *Mealie* ([PR #8984, Merged](https://github.com/mealie-recipes/mealie/pull/8984), `2026`)  
   Fixed cross-household recipe filter leakage in the Python/SQLAlchemy query builder and added multi-tenant pytest regression tests.
@@ -26,6 +28,8 @@ Fourth-year BS Information Technology student specializing in Network and Inform
 
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
+| **HookAnvil** | Offline webhook simulator and integration testing toolkit with signature validation and reliability testing | Node.js, Web Crypto | [Repo](https://github.com/ben-bacs/hookanvil) · [Demo](https://ben-bacs.github.io/hookanvil/) |
+| **Matrix Delta CI** | CI workflow matrix comparison and required-coverage checks; browser, CLI, and GitHub Actions interfaces | JavaScript, Node.js, GitHub Actions | [Repo](https://github.com/ben-bacs/matrix-delta) · [Demo](https://ben-bacs.github.io/matrix-delta/) · [Marketplace](https://github.com/marketplace/actions/matrix-delta-ci) |
 | **SHELLGROUND** | Browser-based Linux command training environment with WASIX sandboxing | TypeScript, WASIX, Linux | [Repo](https://github.com/LINUX-PROJECTS-BENSOY/shellground) |
 | **RESONA** | Windows 11 music-reactive visualizer with native WASAPI loopback DSP and WebGL2 shaders | Rust, Tauri v2, React, TypeScript | [Repo](https://github.com/ben-bacs/RESONA) |
 | **AutoRest** | Offline-first sleep tracking and sleep debt analytics PWA with Web Audio API soundscapes | TypeScript, React, PWA | [Repo](https://github.com/ben-bacs/Sleep-Tracker) · [Live](https://ben-bacs.github.io/Sleep-Tracker/) |
