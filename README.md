@@ -3,7 +3,9 @@
 **Software Developer | Backend Engineering, Application Security & AI-Assisted Development** · BSIT (Network & Information Security), West Visayas State University  
 Iloilo City, Philippines · Open to remote and contract opportunities
 
-[Portfolio](https://ben-bacs.github.io/Portfolio/) · [Resume (PDF)](https://ben-bacs.github.io/Portfolio/Benedict_Neil_Bacud_CV.pdf) · [Email](mailto:benedictneildaculabacud@gmail.com)
+[Portfolio](https://ben-bacs.github.io/Portfolio/) · [Resume (PDF)](https://ben-bacs.github.io/Portfolio/Benedict_Neil_Bacud_CV.pdf)
+
+Reach me at [benedictneilbacud@gmail.com](mailto:benedictneilbacud@gmail.com) or [benedictneildaculabacud@gmail.com](mailto:benedictneildaculabacud@gmail.com).
 
 ---
 
